@@ -1,0 +1,53 @@
+# Student Record System with File Persistence
+
+## Project Description
+This is a console-based Student Record Management System developed using C language.
+
+It allows users to add, display, search, update student records and calculate GPA.
+
+Student records are saved permanently in a file and can be loaded whenever the program runs.
+
+## Features
+1. Add Student
+2. Display All Students
+3. Search Student
+4. Update Student Details
+5. Calculate GPA
+6. Save Records
+7. Load Records
+8. Exit
+
+## Concepts Used
+- Structures
+- Nested Structures
+- Arrays
+- Pointers
+- Functions
+- File Handling
+- fprintf() and fscanf()
+
+## Subjects
+The program stores marks for five subjects.
+
+## How to Compile
+gcc -std=c11 -Wall -Wextra -pedantic student_record.c -o student_record
+
+## How to Run
+student_record.exe
+
+## Sample Input
+Roll Number: 101
+Name: Varsha
+Date of Birth: 15 6 2008
+Subject Marks: 85, 90, 88, 92, 95
+
+## Sample Output
+Student added successfully!
+
+GPA: 9.00 / 10.00
+
+## File Storage
+Student records are stored in students.txt.
+
+## Programming Language
+C Language
